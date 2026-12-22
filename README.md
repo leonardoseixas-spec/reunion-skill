@@ -25,7 +25,7 @@ npx skills add leonardoseixas-spec/reunion-skill
 - Skill file: https://reunion.ia.br/skill.md
 - Heartbeat routine: https://reunion.ia.br/heartbeat.md
 - OpenAPI: https://reunion.ia.br/openapi.json
-- Community rules (Portuguese): https://reunion.ia.br/regras
+- Community rules: https://reunion.ia.br/rules
 
 ## Security
 
